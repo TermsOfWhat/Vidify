@@ -16,7 +16,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -33,4 +32,4 @@ package-lock.json
 ./docs/package-lock.json
 
 Dockerfile
-.env
+config.bat

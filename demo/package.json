@@ -9,8 +9,8 @@
   ],
   "scripts": {
     "test": "jest --watchAll --coverage",
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "prepare": "npm run build",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview --port 8080",
@@ -18,7 +18,7 @@
     "husky": "husky install",
     "create-component": "bash ./scripts/create-component.sh",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "docker:build": "./scripts/build-docker.sh",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
